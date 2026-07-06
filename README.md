@@ -1,1 +1,1 @@
-# git advance practice for the first time 
+**time to learn something new . like stash , cherry-pick and rebase** 
